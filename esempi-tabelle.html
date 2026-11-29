@@ -1,0 +1,129 @@
+<!-- ==================================================================
+     ESEMPI DA INCOLLARE NEL MODULO "CODICE" DI DIVI
+     Ogni blocco è indipendente: copiare solo quello che serve.
+     Richiede divi-tabelle-responsive.html installato una volta nel tema.
+     ================================================================== -->
+
+
+<!-- ===== 1. Intestazione a due livelli (gruppi di colonne) ===== -->
+<div class="cd-tab">
+  <table>
+    <thead>
+      <tr>
+        <td rowspan="2"></td>
+        <th colspan="2">Tecnica di formatura</th>
+        <th colspan="2">Tecnica di fusione</th>
+      </tr>
+      <tr>
+        <th>Formatura</th>
+        <th>%&nbsp;Produzione</th>
+        <th>Forno</th>
+        <th>%&nbsp;Produzione</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Ghisa sferoidale</th>
+        <td>A verde <small>(Sabbia-resina solo per le anime)</small></td>
+        <td>100%</td>
+        <td>Elettrico</td>
+        <td>100%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!-- ===== 2. Tabella semplice (una sola riga di intestazione) ===== -->
+<div class="cd-tab">
+  <table>
+    <thead>
+      <tr>
+        <th>Soluzioni</th>
+        <th>Tecnologia</th>
+        <th>Materiale</th>
+        <th>R<sub>p0,2</sub></th>
+        <th>Rm</th>
+        <th>A5</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Saldatura</td>
+        <td>S890QL</td>
+        <td>900&nbsp;MPa</td>
+        <td>940-1100&nbsp;MPa</td>
+        <td>12%</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Fusione</td>
+        <td>ADI800-10</td>
+        <td>500&nbsp;MPa</td>
+        <td>800&nbsp;MPa</td>
+        <td>10%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!-- ===== 3. Stessa tabella, ma su telefono resta tabella e scorre in orizzontale =====
+     Basta aggiungere la classe cd-tab--scroll.
+     Se la prima cella di ogni riga è un <th>, quella colonna resta fissa durante lo scorrimento. -->
+<div class="cd-tab cd-tab--scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tecnologia</th>
+        <th>Materiale</th>
+        <th>R<sub>p0,2</sub></th>
+        <th>Rm</th>
+        <th>A5</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Saldatura</th>
+        <td>S890QL</td>
+        <td>900&nbsp;MPa</td>
+        <td>940-1100&nbsp;MPa</td>
+        <td>12%</td>
+      </tr>
+      <tr>
+        <th scope="row">Fusione</th>
+        <td>ADI800-10</td>
+        <td>500&nbsp;MPa</td>
+        <td>800&nbsp;MPa</td>
+        <td>10%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!-- ===== 4. Colori diversi per una singola tabella ===== -->
+<div class="cd-tab" style="--cd-head:#1d3557; --cd-head-2:#16283f; --cd-hover:#e8eef6;">
+  <table>
+    <thead>
+      <tr>
+        <th>Tecnologia</th>
+        <th>Materiale</th>
+        <th>Rm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Saldatura</th>
+        <td>S890QL</td>
+        <td>940-1100&nbsp;MPa</td>
+      </tr>
+      <tr>
+        <th scope="row">Fusione</th>
+        <td>ADI800-10</td>
+        <td>800&nbsp;MPa</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
